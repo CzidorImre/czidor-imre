@@ -115,11 +115,10 @@ The domain is new and has almost no sites linking to it. Each of these helps:
 - Guide pages carry only text Imre has approved. No invented prices, cases or quotes.
 - Keep the main page focused. Town links stay in the footer and guide links in the FAQ
   row, never in the main menu.
-- **Known risk:** the footer "Szolgáltatási terület" toggle is the same colour as the
-  footer background (owner's decision). Google's spam policies name same-colour text and
-  links. If Search Console ever shows a manual action, or the town pages drop out of
-  the index, make it visible first: change `color: var(--paper-2)` on `.ftr-area summary`
-  in `src/styles/global.css` to `var(--faint)`.
+- **Footer toggle stays visible.** The "Szolgáltatási terület" toggle used to be the same
+  colour as the footer background, which Google's spam policies treat as hidden links.
+  It was made visible (`var(--faint)`, like the other footer headings) on 2026-11-27
+  after rankings dropped following the Nov 5 release. Don't hide it again.
 
 ## 7. How to add things
 

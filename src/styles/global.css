@@ -311,8 +311,8 @@ em { font-style: italic; }
 .ftr-area summary::-webkit-details-marker { display: none; }
 .ftr-area summary::after { content: '+'; font-family: var(--fm); font-size: 14px; color: var(--faint); transition: transform .2s; }
 .ftr-area[open] summary::after { transform: rotate(45deg); }
-/* Toggle is deliberately the footer's own colour (owner's choice; see seo-plan.md risk note). */
-.ftr-area summary h4, .ftr-area summary::after { color: var(--paper-2); }
+/* Toggle must stay visible: same-colour links count as hidden links under Google spam policies. */
+.ftr-area summary h4, .ftr-area summary::after { color: var(--faint); }
 .ftr-area summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .ftr-bottom { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 .ftr-bottom .copy { font-size: .82rem; color: var(--faint); }
