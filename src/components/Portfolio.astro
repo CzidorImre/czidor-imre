@@ -54,7 +54,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
             <span class="yr">{p.year}</span>
             <span class="cat">{catLabel[p.cat]}</span>
           </div>
-          <h3>{p.title}</h3>
+          <div class="proj-t">{p.title}</div>
           <div class="loc">{p.town}</div>
           {p.desc && <p>{p.desc}</p>}
           <div class="foot">

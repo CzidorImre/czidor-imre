@@ -7,3 +7,17 @@
   X-Frame-Options: SAMEORIGIN
   Cross-Origin-Opener-Policy: same-origin
   Cross-Origin-Resource-Policy: same-origin
+
+# HTML pages: declare the charset in the HTTP header too.
+/
+  Content-Type: text/html; charset=utf-8
+/muszaki-ellenor/*
+  Content-Type: text/html; charset=utf-8
+/tudnivalok/*
+  Content-Type: text/html; charset=utf-8
+/impresszum/
+  Content-Type: text/html; charset=utf-8
+/adatvedelem/
+  Content-Type: text/html; charset=utf-8
+/szakmai-profil/
+  Content-Type: text/html; charset=utf-8
